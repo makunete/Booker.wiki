@@ -9,4 +9,6 @@ Product Backlog
 3. El cliente podrá realizar una busqueda de un libro en concreto gracias a un buscador en la barra de navegación.<br />
 
 4. El cliente podrá realizar una única votación por libro<br />
-        1.Se utilizará una votación por estrellas siendo 1 la peor puntuación y 5 la mejor.
+        1.Se utilizará una votación por estrellas siendo 1 la peor puntuación y 5 la mejor.<br />
+5. El cliente podrá realizar comentarios de lo que le ha parecido el libro que ha leído.<br />
+6. El cliente podrá leer el libro en la própia página o podrá descargarlo
