@@ -14,3 +14,4 @@ Product Backlog
 7. Acceso del cliente a las distintas opciones en la barra de navegación.<br />
          1. El cliente podrá realizar una busqueda de un libro en concreto gracias a un buscador.<br />
          2. El cliente podrá acceder a una zona donde estén los libros subidos clasificados por su género literario.<br />
+         3. El cliente podrá acceder a una zona donde haya un formulario para que pueda subir su libro.
