@@ -1,6 +1,6 @@
 Product Backlog
 
-1.Los cliente se tienen que poder conectar e identificarse, con uno o distintos sistemas abiertos como OAuth (facebook). Si no queda más remedio se puede hacer con cuentas propias pero se quiere evitar el mantenimiento de usuarios y contraseñas.
+1. Los cliente se tienen que poder conectar e identificarse, con uno o distintos sistemas abiertos como OAuth (facebook). Si no queda más remedio se puede hacer con cuentas propias pero se quiere evitar el mantenimiento de usuarios y contraseñas.
 
 2. El cliente podrá acceder a distintas secciones en la página para facilitar la búsqueda de libros de su agrado<br />                                                                                                1. Habrá una sección de los libros más votados por los usuarios.<br />
              2. Una sección de los últimos libros publicados por los usuarios.<br />
