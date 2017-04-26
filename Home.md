@@ -4,7 +4,7 @@ Product Backlog
 
 2. El cliente podrá acceder a distintas secciones en la página para facilitar la búsqueda de libros de su agrado<br />                                                                                                1. Habrá una sección de los libros más votados por los usuarios.<br />
              2. Una sección de los últimos libros publicados por los usuarios.<br />
-             3. Una sección donde esten todos los libros en general.<br /><br />
+             3. Una sección donde esten todos los libros en general.<br />
 
 3. El cliente podrá realizar una busqueda de un libro en concreto gracias a un buscador en la barra de navegación.<br />
 
