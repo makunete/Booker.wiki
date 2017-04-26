@@ -12,4 +12,5 @@ Product Backlog
 5. El cliente podrá realizar comentarios de lo que le ha parecido el libro que ha leído.<br />
 6. El cliente podrá leer el libro en la própia página o podrá descargarlo.<br />
 7. Acceso del cliente a las distintas opciones en la barra de navegación.<br />
-         1. El cliente podrá realizar una busqueda de un libro en concreto gracias a un buscador.
+         1. El cliente podrá realizar una busqueda de un libro en concreto gracias a un buscador.<br />
+         2. El cliente podrá acceder a una zona donde estén los libros subidos clasificados por su género literario.<br />
