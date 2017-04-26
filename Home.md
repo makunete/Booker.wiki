@@ -1,13 +1,12 @@
 Product Backlog
 
-1.Los cliente se tienen que poder conectar e identificarse, con uno o distintos sistemas abiertos como OAuth (facebook). Si no queda más remedio se puede hacer con cuentas propias pero se quiere evitar el mantenimiento de usuarios y contraseñas. 
+1.Los cliente se tienen que poder conectar e identificarse, con uno o distintos sistemas abiertos como OAuth (facebook). Si no queda más remedio se puede hacer con cuentas propias pero se quiere evitar el mantenimiento de usuarios y contraseñas.
 
-2. El cliente podrá acceder a distintas secciones en la página para facilitar la búsqueda de libros de su agrado
-        1. Habrá una sección de los libros más votados por los usuarios.
-        2. Una sección de los últimos libros publicados por los usuarios.
-        3. Una sección donde esten todos los libros en general.
+2. El cliente podrá acceder a distintas secciones en la página para facilitar la búsqueda de libros de su agrado<br />                                                                                     .            1. Habrá una sección de los libros más votados por los usuarios.<br />
+             2. Una sección de los últimos libros publicados por los usuarios.<br />
+             3. Una sección donde esten todos los libros en general.<br /><br />
 
-3. El cliente podrá realizar una busqueda de un libro en concreto gracias a un buscador en la barra de navegación.
+3. El cliente podrá realizar una busqueda de un libro en concreto gracias a un buscador en la barra de navegación.<br />
 
-4. El cliente podrá realizar una única votación por libro
+4. El cliente podrá realizar una única votación por libro<br />
         1.Se utilizará una votación por estrellas siendo 1 la peor puntuación y 5 la mejor.
